@@ -52,4 +52,4 @@ added text -> CONFLICTING.
 
 MIT licensed. Tests: `node test/classifier.test.js`.
 
-Kit with the Python CLI, the offline fixture and this action bundled: https://vedovino.gumroad.com/l/hhfiwl
+Kit with the Python CLI, the offline fixture and this action bundled: https://vedovino.gumroad.com/l/hhfiwl?utm_source=github&utm_medium=readme&utm_campaign=patch-conflict-action
